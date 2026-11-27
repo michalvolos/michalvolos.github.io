@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kore, a home robot companion</title>
+<meta name="description" content="Kore is a small home robot that talks with one family, a private non-commercial project.">
+<style>
+  :root { --bg: #fbf8f3; --fg: #23201c; --muted: #6b645b; --accent: #2f6f62; --card: #ffffff; --line: #e7e0d6; color-scheme: light; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #171614; --fg: #ece7df; --muted: #a59d92; --accent: #7cc4b3; --card: #211f1c; --line: #34302b; color-scheme: dark; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 3rem max(16px, env(safe-area-inset-left, 0px)) 4rem; }
+  h1 { font-size: 2.3rem; line-height: 1.15; margin: 0 0 .4rem; text-wrap: balance; }
+  .say { color: var(--muted); font-style: italic; margin: 0 0 2rem; }
+  h2 { font: 600 .8rem/1.2 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 2.4rem 0 .6rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.2rem; }
+  a { color: var(--accent); }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font: 14px/1.5 system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kore</h1>
+  <p class="say">A home robot companion (say it "Kori")</p>
+
+  <p>Kore is a small table-top robot, a Reachy Mini, that talks with one family at home. She chats by voice,
+  recognises the family, remembers what they tell her, plays music and dances. She is a private, non-commercial
+  project for that one household, and is not offered to anyone else.</p>
+
+  <h2>What she can do with Google</h2>
+  <div class="card">
+    <p>Only with her owner's permission, given on Google's own consent screen, Kore can:</p>
+    <ul>
+      <li>see the owner's Google Calendar and add an appointment, after reading it back and hearing a yes;</li>
+      <li>read the owner's Gmail aloud in short summaries, and send an email or a reply only after reading the whole
+      email back and hearing a clear yes;</li>
+      <li>look up a name in the owner's Google Contacts, to find an email address or phone number;</li>
+      <li>see, add to and tick off the owner's Google Tasks to-do lists;</li>
+      <li>see the owner's YouTube playlists (read-only).</li>
+    </ul>
+    <p>She only does these things when the owner asks her to, and she uses them only for the owner.</p>
+  </div>
+
+  <h2>Privacy</h2>
+  <p>How Kore handles this information is described in her <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>Kore is a personal project. Last updated 27 November 2026.</footer>
+</main>
+</body>
+</html>
